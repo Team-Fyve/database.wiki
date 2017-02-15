@@ -1,4 +1,5 @@
-1.
-2.
-3.
-4.
+1. Create database repository. (1 day)
+2. Develop database elements. (2 days)
+3. Review elements. (2 days)
+4. Create database. (1 day)
+5. Connect database to website. (3 days)
